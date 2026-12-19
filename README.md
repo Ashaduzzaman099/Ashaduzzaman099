@@ -122,6 +122,16 @@ Business applications developed to simplify operational workflows.
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,windows,linux,vercel,supabase" alt="Tools & Platforms">
 </p>
 
+
+<h2>
+  <img src="https://img.icons8.com/fluency/48/snake.png" width="25" align="absmiddle" alt="Snake">
+  GitHub Contributions
+</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ashaduzzaman099/Ashaduzzaman099/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake">
+</p>
+
 ---
 
 <h2>
