@@ -12,51 +12,33 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Ashaduzzaman099">
-    <img src="https://komarev.com/ghpvc/?username=Ashaduzzaman099&label=Profile%20Views&color=2B90FF&style=flat" alt="Profile Views">
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=Ashaduzzaman099&label=Profile%20Views&color=2B90FF&style=flat" alt="Profile Views">
 </p>
 
 ---
 
-
-
-
-
-
 <h2>
-  <img src="https://img.icons8.com/fluency/48/package.png"
-       width="28"
-       height="28"
-       align="center"
-       alt="About Me" />
-  &nbsp;About Me
+  <img src="https://img.icons8.com/fluency/48/package.png" width="25" align="absmiddle" alt="About Me">
+  About Me
 </h2>
-
 
 Computer Science & Engineering graduate passionate about building scalable, practical, and user-focused software solutions.
 
-- <img src="https://img.icons8.com/fluency/20/graduation-cap.png" width="16"/> **Education:** B.Sc. in Computer Science & Engineering
-- <img src="https://img.icons8.com/fluency/20/source-code.png" width="16"/> **Development:** Full-Stack Software Engineering
-- <img src="https://cdn.simpleicons.org/react/61DAFB" width="16"/> **Frontend:** React.js, Next.js, JavaScript, TypeScript
-- <img src="https://cdn.simpleicons.org/nodedotjs/339933" width="16"/> **Backend:** Node.js, Express.js, REST APIs
-- <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="16"/> **Database:** PostgreSQL, MongoDB
-- <img src="https://img.icons8.com/fluency/20/package.png" width="16"/> **Experience:** Business Automation & Custom Software Solutions
-- <img src="https://cdn.simpleicons.org/openai/FFFFFF" width="16"/> **Exploring:** AI Integration, System Design & Cloud Technologies
-- <img src="https://img.icons8.com/fluency/20/goal.png" width="16"/> **Focus:** Software Engineering, Backend Development & IT Solutions
+- <img src="https://img.icons8.com/fluency/20/graduation-cap.png" width="16" align="absmiddle" alt="Education"> **Education:** B.Sc. in Computer Science & Engineering
+- <img src="https://img.icons8.com/fluency/20/source-code.png" width="16" align="absmiddle" alt="Development"> **Development:** Full-Stack Software Engineering
+- <img src="https://cdn.simpleicons.org/react/61DAFB" width="16" align="absmiddle" alt="Frontend"> **Frontend:** React.js, Next.js, JavaScript, TypeScript
+- <img src="https://cdn.simpleicons.org/nodedotjs/339933" width="16" align="absmiddle" alt="Backend"> **Backend:** Node.js, Express.js, REST APIs
+- <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="16" align="absmiddle" alt="Database"> **Database:** PostgreSQL, MongoDB
+- <img src="https://img.icons8.com/fluency/20/package.png" width="16" align="absmiddle" alt="Experience"> **Experience:** Business Automation & Custom Software Solutions
+- <img src="https://cdn.simpleicons.org/openai/FFFFFF" width="16" align="absmiddle" alt="AI"> **Exploring:** AI Integration, System Design & Cloud Technologies
+- <img src="https://img.icons8.com/fluency/20/goal.png" width="16" align="absmiddle" alt="Focus"> **Focus:** Software Engineering, Backend Development & IT Solutions
 
-
-
+---
 
 <h2>
-  <img src="https://img.icons8.com/fluency/48/briefcase.png"
-       width="28"
-       height="28"
-       align="center"
-       alt="Experience icon" />
-  &nbsp;Practical Experience
+  <img src="https://img.icons8.com/fluency/48/briefcase.png" width="25" align="absmiddle" alt="Practical Experience">
+  Practical Experience
 </h2>
-
 
 Developed and maintained **business-focused software solutions** to streamline operations, automate workflows, and minimize manual tasks.
 
@@ -70,18 +52,12 @@ Developed and maintained **business-focused software solutions** to streamline o
 
 ---
 
-
 <h2>
-  <img src="https://img.icons8.com/fluency/48/project.png"
-       width="28"
-       height="28"
-       align="center"
-       alt="Featured Projects" />
-  &nbsp;Featured Projects
+  <img src="https://img.icons8.com/fluency/48/project.png" width="25" align="absmiddle" alt="Featured Projects">
+  Featured Projects
 </h2>
 
-
-### EventHive – Event & Ticket Booking Platform
+### 🚀 EventHive – Event & Ticket Booking Platform
 
 A backend-focused event management and ticket booking application.
 
@@ -97,7 +73,7 @@ A backend-focused event management and ticket booking application.
 
 🔗 [View EventHive Repository](https://github.com/Ashaduzzaman099/eventhive)
 
-### Business Automation Solutions
+### ⚙️ Business Automation Solutions
 
 Business applications developed to simplify operational workflows.
 
@@ -111,13 +87,10 @@ Business applications developed to simplify operational workflows.
 
 ---
 
-
-
-
-## <img src="https://img.icons8.com/fluency/48/maintenance.png" width="25" align="absmiddle" /> Technology Stack
-
-
-
+<h2>
+  <img src="https://img.icons8.com/fluency/48/maintenance.png" width="25" align="absmiddle" alt="Technology Stack">
+  Technology Stack
+</h2>
 
 **Languages**
 
@@ -146,12 +119,15 @@ Business applications developed to simplify operational workflows.
 **Tools & Platforms**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,windows,linux,vercel,supabase" alt="Tools">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,windows,linux,vercel,supabase" alt="Tools & Platforms">
 </p>
 
 ---
 
-## 📊 GitHub Statistics
+<h2>
+  <img src="https://img.icons8.com/fluency/48/combo-chart.png" width="25" align="absmiddle" alt="GitHub Statistics">
+  GitHub Statistics
+</h2>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Ashaduzzaman099&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats">
@@ -164,7 +140,10 @@ Business applications developed to simplify operational workflows.
 
 ---
 
-## 🤝 Connect With Me
+<h2>
+  <img src="https://img.icons8.com/fluency/48/handshake.png" width="25" align="absmiddle" alt="Connect With Me">
+  Connect With Me
+</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ashik099">
