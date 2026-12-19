@@ -19,22 +19,20 @@
 
 ---
 
+
 ## 🚀 About Me
 
-I'm a Computer Science and Engineering graduate passionate about developing practical, scalable, and user-focused software solutions.
+Computer Science & Engineering graduate passionate about building scalable, practical, and user-focused software solutions.
 
-I enjoy transforming real-world business problems into functional applications using modern web technologies, backend development, database management, and automation.
+- <img src="https://img.icons8.com/fluency/20/graduation-cap.png" width="16"/> **Education:** B.Sc. in Computer Science & Engineering
+- <img src="https://img.icons8.com/fluency/20/source-code.png" width="16"/> **Development:** Full-Stack Software Engineering
+- <img src="https://cdn.simpleicons.org/react/61DAFB" width="16"/> **Frontend:** React.js, Next.js, JavaScript, TypeScript
+- <img src="https://cdn.simpleicons.org/nodedotjs/339933" width="16"/> **Backend:** Node.js, Express.js, REST APIs
+- <img src="https://cdn.simpleicons.org/postgresql/4169E1" width="16"/> **Database:** PostgreSQL, MongoDB
+- <img src="https://img.icons8.com/fluency/20/package.png" width="16"/> **Experience:** Business Automation & Custom Software Solutions
+- <img src="https://cdn.simpleicons.org/openai/FFFFFF" width="16"/> **Exploring:** AI Integration, System Design & Cloud Technologies
+- <img src="https://img.icons8.com/fluency/20/goal.png" width="16"/> **Focus:** Software Engineering, Backend Development & IT Solutions
 
-- 🎓 B.Sc. in Computer Science & Engineering.
-- 💻 Full Stack Software Development.
-- 🌐 Frontend: React.js, Next.js, JavaScript, TypeScript.
-- ⚙️ Backend: Node.js, Express.js, REST APIs.
-- 🗄️ Database: PostgreSQL, MongoDB.
-- 🛠️ Experience building business automation software.
-- 📚 Exploring AI Integration, System Design, and Cloud Technologies.
-- 🎯 Interested in Software Engineering, Backend Development, and IT Solutions.
-
----
 
 ## 💼 Practical Experience
 
