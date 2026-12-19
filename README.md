@@ -23,7 +23,16 @@
 
 
 
-## <img src="https://img.icons8.com/fluency/48/package.png" width="28" align="center" /> About Me
+
+<h2>
+  <img src="https://img.icons8.com/fluency/48/package.png"
+       width="28"
+       height="28"
+       align="center"
+       alt="About Me" />
+  &nbsp;About Me
+</h2>
+
 
 Computer Science & Engineering graduate passionate about building scalable, practical, and user-focused software solutions.
 
@@ -38,7 +47,16 @@ Computer Science & Engineering graduate passionate about building scalable, prac
 
 
 
-## <img src="https://img.icons8.com/fluency/48/briefcase.png" width="28" align="center" /> Practical Experience
+
+<h2>
+  <img src="https://img.icons8.com/fluency/48/briefcase.png"
+       width="28"
+       height="28"
+       align="center"
+       alt="Experience icon" />
+  &nbsp;Practical Experience
+</h2>
+
 
 Developed and maintained **business-focused software solutions** to streamline operations, automate workflows, and minimize manual tasks.
 
@@ -52,7 +70,16 @@ Developed and maintained **business-focused software solutions** to streamline o
 
 ---
 
-## 🧑‍💻 Featured Projects
+
+<h2>
+  <img src="https://img.icons8.com/fluency/48/project.png"
+       width="28"
+       height="28"
+       align="center"
+       alt="Featured Projects" />
+  &nbsp;Featured Projects
+</h2>
+
 
 ### EventHive – Event & Ticket Booking Platform
 
@@ -84,7 +111,16 @@ Business applications developed to simplify operational workflows.
 
 ---
 
-## 🛠️ Technology Stack
+
+<h2>
+  <img src="https://img.icons8.com/fluency/48/maintenance.png"
+       width="28"
+       height="28"
+       align="center"
+       alt="Technology Stack" />
+  &nbsp;Technology Stack
+</h2>
+
 
 **Languages**
 
