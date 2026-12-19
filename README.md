@@ -1,100 +1,82 @@
-\<!-- ========================================= -->
 
-\<!-- GITHUB PROFILE README - ASHIK -->
+<p align="center">
+  <img src="./banner/github_banner.png" width="100%" alt="Md Ashaduzzaman Ashik">
+</p>
 
-\<!-- ========================================= -->
+<h1 align="center">Hi 👋, I'm Md Ashaduzzaman Ashik</h1>
 
-\<!-- PROFILE BANNER -->
+<h3 align="center">AI-Integrated Full Stack Developer | Software Engineer</h3>
 
-\<p align="center">
-&#x20; \<img src="./banner/github_banner.png" width="100%" alt="Md Ashaduzzaman Ashik - GitHub Banner">
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2B90FF&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;React.js+%7C+Next.js+%7C+Node.js;Backend+%26+Database+Development;Business+Automation+Solutions" alt="Typing SVG">
+</p>
 
-\<!-- INTRODUCTION -->
-
-\<h1 align="center">Hi 👋, I'm Md Ashaduzzaman Ashik\</h1>
-
-\<h3 align="center">
-&#x20; AI-Integrated Full Stack Developer | Software Engineer | CSE Graduate
-\</h3>
-
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2B90FF&center=true&vCenter=true&width=650&lines=Full+Stack+Web+Developer;React.js+%7C+Next.js+%7C+Node.js;Backend+%26+Database+Development;Business+Automation+Solutions;Building+Practical+Software+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=2B90FF\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Web+Developer;React.js+%7C+Next.js+%7C+Node.js;Backend+%26+Database+Development;Business+Automation+Solutions;Building+Practical+Software+Solutions)" alt="Typing SVG">
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/Ashaduzzaman099](https://github.com/Ashaduzzaman099)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=Ashaduzzaman099&label=Profile%20Views&color=2B90FF&style=flat](https://komarev.com/ghpvc/?username=Ashaduzzaman099\&label=Profile%20Views\&color=2B90FF\&style=flat)" alt="Profile Views">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/Ashaduzzaman099">
+    <img src="https://komarev.com/ghpvc/?username=Ashaduzzaman099&label=Profile%20Views&color=2B90FF&style=flat" alt="Profile Views">
+  </a>
+</p>
 
 ---
 
 ## 🚀 About Me
 
-I'm a Computer Science and Engineering graduate passionate about building practical, scalable, and user-focused software solutions.
+I'm a Computer Science and Engineering graduate passionate about developing practical, scalable, and user-focused software solutions.
 
-I enjoy transforming real-world business problems into functional software applications through modern web technologies, backend development, database management, and automation.
+I enjoy transforming real-world business problems into functional applications using modern web technologies, backend development, database management, and automation.
 
-- 🎓 **Education:** B.Sc. in Computer Science & Engineering.
-- 💻 **Professional Focus:** Full Stack Software Development.
-- 🌐 **Frontend:** React.js, Next.js, JavaScript, TypeScript.
-- ⚙️ **Backend:** Node.js, Express.js, REST API Development.
-- 🗄️ **Database:** PostgreSQL, MongoDB.
-- 🛠️ **Practical Experience:** Developed business automation tools, including Invoice Generator, Stock Management System, Product Tracking, Accounts Due Management, and Sales Tracking solutions.
-- 📚 **Currently Exploring:** Advanced Backend Development, AI Integration, System Design, and Cloud Technologies.
-- 🎯 **Career Interests:** Software Engineering, Full Stack Development, Backend Engineering, and IT Solutions.
+- 🎓 B.Sc. in Computer Science & Engineering.
+- 💻 Full Stack Software Development.
+- 🌐 Frontend: React.js, Next.js, JavaScript, TypeScript.
+- ⚙️ Backend: Node.js, Express.js, REST APIs.
+- 🗄️ Database: PostgreSQL, MongoDB.
+- 🛠️ Experience building business automation software.
+- 📚 Exploring AI Integration, System Design, and Cloud Technologies.
+- 🎯 Interested in Software Engineering, Backend Development, and IT Solutions.
 
 ---
 
-## 💼 Practical Experience & Business Solutions
+## 💼 Practical Experience
 
-I have independently developed and maintained business-oriented software solutions to improve operational efficiency and reduce manual work.
+I have independently developed business-oriented software solutions to improve operational efficiency and reduce manual work.
 
-| Software Solution       | Key Functionality                        |
-| ----------------------- | ---------------------------------------- |
-| Invoice Generator       | Invoice creation and management          |
-| Stock Management System | Inventory and stock transaction tracking |
-| Product Tracking System | Product and officer-wise tracking        |
-| Accounts Due Management | Dealer outstanding and due calculations  |
-| Sales Tracking System   | Sales monitoring and reporting           |
-
-**My Approach:** Building practical software solutions that solve real-world business problems.
+| Software Solution | Key Functionality |
+|---|---|
+| Invoice Generator | Invoice creation and management |
+| Stock Management | Inventory and transaction tracking |
+| Product Tracker | Product and officer-wise tracking |
+| Accounts Due Management | Dealer outstanding calculations |
+| Sales Tracking | Sales monitoring and reporting |
 
 ---
 
 ## 🧑‍💻 Featured Projects
 
-### 1. EventHive – Event & Ticket Booking Platform
+### EventHive – Event & Ticket Booking Platform
 
 A backend-focused event management and ticket booking application.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,typescript,express,postgres](https://skillicons.dev/icons?i=nodejs,typescript,express,postgres)" alt="EventHive Technologies">
-\</p>
-
-**Key Features:**
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,typescript,express,postgres" alt="EventHive Stack">
+</p>
 
 - RESTful API development.
-- Authentication and JWT-based authorization.
-- Role-based access control.
-- Event creation, updating, and deletion.
-- Ticket booking and cancellation.
+- JWT authentication and role-based authorization.
+- Event management and ownership validation.
+- Booking creation and cancellation.
 - PostgreSQL transactions and concurrency handling.
 
-🔗 **Repository:** [EventHive](https://github.com/Ashaduzzaman099/eventhive)
+🔗 [View EventHive Repository](https://github.com/Ashaduzzaman099/eventhive)
 
-### 2. Business Automation Solutions
+### Business Automation Solutions
 
-Business-focused applications developed to simplify operational workflows.
-
-**Key Features:**
+Business applications developed to simplify operational workflows.
 
 - Automated invoice generation.
 - Inventory and stock management.
 - Product tracking.
 - Dealer due calculations.
-- Sales reporting and monitoring.
+- Sales reporting.
 
 **Technologies:** JavaScript, Google Apps Script, Spreadsheet Automation.
 
@@ -102,81 +84,81 @@ Business-focused applications developed to simplify operational workflows.
 
 ## 🛠️ Technology Stack
 
-### Programming Languages
+**Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=javascript,typescript,html,css](https://skillicons.dev/icons?i=javascript,typescript,html,css)" alt="Programming Languages">
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,html,css" alt="Languages">
+</p>
 
-### Frontend Development
+**Frontend**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap](https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap)" alt="Frontend Technologies">
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap" alt="Frontend">
+</p>
 
-### Backend Development
+**Backend**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" alt="Backend Technologies">
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend">
+</p>
 
-### Database & Data Management
+**Database**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb](https://skillicons.dev/icons?i=postgres,mongodb)" alt="Database Technologies">
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb" alt="Database">
+</p>
 
-### Development Tools
+**Tools & Platforms**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,windows,linux](https://skillicons.dev/icons?i=git,github,vscode,postman,windows,linux)" alt="Development Tools">
-\</p>
-
-### Deployment & Cloud
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=vercel,supabase](https://skillicons.dev/icons?i=vercel,supabase)" alt="Deployment Technologies">
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,windows,linux,vercel,supabase" alt="Tools">
+</p>
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Ashaduzzaman099&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Ashaduzzaman099\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180" alt="GitHub Statistics">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Ashaduzzaman099&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Ashaduzzaman099\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180" alt="Most Used Languages"> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ashaduzzaman099&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashaduzzaman099&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages">
+</p>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Ashaduzzaman099&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Ashaduzzaman099\&theme=tokyonight\&hide_border=true)" width="70%" alt="GitHub Contribution Streak"> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Ashaduzzaman099&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak">
+</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://www.linkedin.com/in/ashik099](https://www.linkedin.com/in/ashik099)" target="\_blank">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="42" alt="LinkedIn">
-&#x20; \</a>
-&#x20; \&nbsp;
-&#x20; \<a href="[https://github.com/Ashaduzzaman099](https://github.com/Ashaduzzaman099)" target="\_blank">
-&#x20;   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="42" alt="GitHub">
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ashik099">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn">
+  </a>
+  &nbsp;
+  <a href="https://github.com/Ashaduzzaman099">
+    <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub">
+  </a>
+</p>
 
-- 📧 **Email:** [ashaduzzaman099@gmail.com](mailto\:ashaduzzaman099@gmail.com)
-- 💼 **LinkedIn:** [Ashik](https://www.linkedin.com/in/ashik099)
-- 💻 **GitHub:** [Ashaduzzaman099](https://github.com/Ashaduzzaman099)
-- 🌐 **Portfolio:** In Development
+<p align="center">
+  📧 <a href="mailto:ashaduzzaman099@gmail.com">Email Me</a>
+  &nbsp; | &nbsp;
+  💼 <a href="https://www.linkedin.com/in/ashik099">LinkedIn</a>
+  &nbsp; | &nbsp;
+  💻 <a href="https://github.com/Ashaduzzaman099">GitHub</a>
+</p>
+
+<p align="center">
+  🌐 Portfolio: In Development
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<b>Building software that solves real-world problems.\</b>
-\</p>
+<p align="center">
+  <b>Building software that solves real-world problems.</b>
+</p>
 
-\<p align="center">
-&#x20; \<i>Learn • Build • Improve • Innovate\</i>
-\</p>
-
-\<!-- ========================================= -->
-
-\<!-- END OF README -->
-
-\<!-- ========================================= -->
+<p align="center">
+  <i>Learn • Build • Improve • Innovate</i>
+</p>
