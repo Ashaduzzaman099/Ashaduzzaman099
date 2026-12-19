@@ -22,7 +22,8 @@
 
 
 
-## <img src="https://cdn.simpleicons.org/aboutdotme/FFFFFF" width="25" align="center" /> About Me
+
+## <img src="https://img.icons8.com/fluency/48/package.png" width="28" align="center" /> About Me
 
 Computer Science & Engineering graduate passionate about building scalable, practical, and user-focused software solutions.
 
@@ -36,17 +37,18 @@ Computer Science & Engineering graduate passionate about building scalable, prac
 - <img src="https://img.icons8.com/fluency/20/goal.png" width="16"/> **Focus:** Software Engineering, Backend Development & IT Solutions
 
 
-## 💼 Practical Experience
 
-I have independently developed business-oriented software solutions to improve operational efficiency and reduce manual work.
+## <img src="https://img.icons8.com/fluency/48/briefcase.png" width="28" align="center" /> Practical Experience
 
-| Software Solution | Key Functionality |
-|---|---|
-| Invoice Generator | Invoice creation and management |
-| Stock Management | Inventory and transaction tracking |
-| Product Tracker | Product and officer-wise tracking |
-| Accounts Due Management | Dealer outstanding calculations |
-| Sales Tracking | Sales monitoring and reporting |
+Developed and maintained **business-focused software solutions** to streamline operations, automate workflows, and minimize manual tasks.
+
+| Software Solution | Key Capabilities |
+|:---|:---|
+| 📄 **Invoice Generator** | Invoice creation and management |
+| 📦 **Stock Management System** | Inventory and stock transaction tracking |
+| 🔍 **Product Tracking System** | Product and officer-wise tracking |
+| 💰 **Accounts Due Management** | Dealer outstanding and due calculations |
+| 📊 **Sales Tracking System** | Sales monitoring and reporting |
 
 ---
 
