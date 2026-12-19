@@ -20,7 +20,8 @@
 ---
 
 
-## 🚀 About Me
+
+## <img src="https://img.icons8.com/fluency/32/package.png" width="25" align="center" /> About Me
 
 Computer Science & Engineering graduate passionate about building scalable, practical, and user-focused software solutions.
 
