@@ -113,10 +113,9 @@ Business applications developed to simplify operational workflows.
 
 
 
-<h2>
-  <img src="https://img.icons8.com/fluency/48/maintenance.png" width="24" alt="Technology Stack" />
-  <sub>Technology Stack</sub>
-</h2>
+
+## <img src="https://img.icons8.com/fluency/48/maintenance.png" width="25" align="absmiddle" /> Technology Stack
+
 
 
 
