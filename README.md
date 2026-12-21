@@ -18,7 +18,7 @@
 ---
 
 <h2>
-  <img src="https://cdn.simpleicons.org/openai/FFFFFF">
+  <img src="https://img.icons8.com/fluency/48/package.png" width="25" align="absmiddle" alt="About Me">
   About Me
 </h2>
 
