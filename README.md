@@ -1,4 +1,3 @@
-
 <p align="center">
   <img src="./banner/github_banner.png" width="100%" alt="Md Ashaduzzaman Ashik">
 </p>
@@ -6,6 +5,10 @@
 <h1 align="center">Hi 👋, I'm Md Ashaduzzaman Ashik</h1>
 
 <h3 align="center">AI-Integrated Full Stack Developer | Software Engineer</h3>
+
+<p align="center">
+  🌐 <strong>Portfolio:</strong> <a href="https://ashik-dev-zeta.vercel.app/" target="_blank">ashik-dev-zeta.vercel.app</a>
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2B90FF&center=true&vCenter=true&width=600&lines=Full+Stack+Web+Developer;React.js+%7C+Next.js+%7C+Node.js;Backend+%26+Database+Development;Business+Automation+Solutions" alt="Typing SVG">
@@ -16,6 +19,7 @@
 </p>
 
 ---
+
 
 <h2>
   <img src="https://img.icons8.com/fluency/48/package.png" width="25" align="absmiddle" alt="About Me">
