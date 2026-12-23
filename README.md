@@ -174,7 +174,7 @@ Business applications developed to simplify operational workflows.
 </p>
 
 <p align="center">
-  🌐 Portfolio: In Development
+  🌐 Portfolio: <a href="https://ashik-dev-zeta.vercel.app/">Ashaduzzaman Ashik</a>
 </p>
 
 ---
