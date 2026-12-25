@@ -55,7 +55,6 @@ Developed and maintained **business-focused software solutions** to streamline o
 | 📊 **Sales Tracking System** | Sales monitoring and reporting |
 
 ---
-
 <h2>
   <img src="https://img.icons8.com/fluency/48/project.png" width="25" align="absmiddle" alt="Featured Projects">
   Featured Projects
